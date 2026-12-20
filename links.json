@@ -925,6 +925,21 @@
       "added": "2026-11-21",
       "article": "articles/video/iduanju.md",
       "risk": false
+    },
+    {
+      "name": "TVAPP 电视APP合集",
+      "url": "https://github.com/youhunwl/TVAPP",
+      "summary": "TVBox影视、直播源与K歌电视APP合集",
+      "category": "github",
+      "tags": [
+        "TVBox",
+        "电视APP",
+        "直播源",
+        "APK"
+      ],
+      "added": "2026-12-20",
+      "article": "articles/github/tvapp.md",
+      "risk": true
     }
   ]
 }

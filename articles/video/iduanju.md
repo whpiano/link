@@ -1,7 +1,7 @@
 # i短剧（iDuanJu）
 
 - **原链接：** <https://github.com/my-name-is-alan/iDuanJu>
-- **分类：** 视频与影音
+- **分类：** 视频娱乐
 - **标签：** `iOS` `短剧` `开源` `Swift`
 - **收录日期：** 2026-11-21
 
