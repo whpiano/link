@@ -940,6 +940,48 @@
       "added": "2026-12-20",
       "article": "articles/github/tvapp.md",
       "risk": true
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "summary": "iOS 侧载工具，授权并安装 3uTools 加密 IPA",
+      "category": "github",
+      "tags": [
+        "iOS",
+        "IPA",
+        "侧载"
+      ],
+      "added": "2026-12-21",
+      "article": "articles/github/3ufpsync-ios.md",
+      "risk": true
+    },
+    {
+      "name": "muse-video-replica",
+      "url": "https://github.com/Jasper1277/muse-video-replica",
+      "summary": "把参考短视频拆成 Muse 复刻提示词的 Skill",
+      "category": "ai-tools",
+      "tags": [
+        "Skill",
+        "视频",
+        "ffmpeg"
+      ],
+      "added": "2026-12-21",
+      "article": "articles/ai-tools/muse-video-replica.md",
+      "risk": false
+    },
+    {
+      "name": "wechat-bot",
+      "url": "https://github.com/wangrongding/wechat-bot/blob/main/README.zh-CN.md",
+      "summary": "微信/飞书/TG 接入多种 AI 的机器人",
+      "category": "github",
+      "tags": [
+        "微信机器人",
+        "ChatGPT",
+        "Wechaty"
+      ],
+      "added": "2026-12-21",
+      "article": "articles/github/wechat-bot.md",
+      "risk": false
     }
   ]
 }

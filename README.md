@@ -2,7 +2,7 @@
 
 > Sky 收藏的链接合集：每条都配一篇中文说明文章，按分类整理。
 
-共收录 **60** 个链接。点「说明」看我写的中文文章，点「原链接」直达网站。
+共收录 **63** 个链接。点「说明」看我写的中文文章，点「原链接」直达网站。
 
 **分类：** [🤖 AI 工具](#ai-tools) · [🎁 免费资源](#free) · [🐙 GitHub 开源项目](#github) · [🔀 API 中转站](#relay) · [💬 提示词](#prompts) · [🛠️ 开发编程](#dev) · [🎨 设计创意](#design) · [⚡ 效率办公](#productivity) · [📚 学习知识](#learning) · [👥 社交社区](#community) · [🎬 视频娱乐](#video)
 
@@ -12,6 +12,7 @@
 
 | 名称 | 简介 | 链接 |
 | --- | --- | --- |
+| **[muse-video-replica](articles/ai-tools/muse-video-replica.md)** | 把参考短视频拆成 Muse 复刻提示词的 Skill `Skill` `视频` `ffmpeg` | [说明](articles/ai-tools/muse-video-replica.md) · [原链接](https://github.com/Jasper1277/muse-video-replica) |
 | **[Freebuff](articles/ai-tools/freebuff.md)** | 靠广告支撑的免费不限量 AI 编程智能体，多端可用 `AI 编程` `编程助手` `免费` `Codebuff` `CLI` | [说明](articles/ai-tools/freebuff.md) · [原链接](https://freebuff.com) |
 | **[Claude](articles/ai-tools/claude.md)** | Anthropic 推出的 AI 助手，擅长长文与代码 `对话` `代码` `长文` | [说明](articles/ai-tools/claude.md) · [原链接](https://claude.ai/) |
 | **[ChatGPT](articles/ai-tools/chatgpt.md)** | OpenAI 的通用 AI 对话助手 `对话` `写作` `OpenAI` | [说明](articles/ai-tools/chatgpt.md) · [原链接](https://chatgpt.com/) |
@@ -50,6 +51,8 @@
 
 | 名称 | 简介 | 链接 |
 | --- | --- | --- |
+| **[3uFPSync-iOS](articles/github/3ufpsync-ios.md)** ⚠️ | iOS 侧载工具，授权并安装 3uTools 加密 IPA `iOS` `IPA` `侧载` | [说明](articles/github/3ufpsync-ios.md) · [原链接](https://github.com/soci-art/3uFPSync-iOS) |
+| **[wechat-bot](articles/github/wechat-bot.md)** | 微信/飞书/TG 接入多种 AI 的机器人 `微信机器人` `ChatGPT` `Wechaty` | [说明](articles/github/wechat-bot.md) · [原链接](https://github.com/wangrongding/wechat-bot/blob/main/README.zh-CN.md) |
 | **[TVAPP 电视APP合集](articles/github/tvapp.md)** ⚠️ | TVBox影视、直播源与K歌电视APP合集 `TVBox` `电视APP` `直播源` `APK` | [说明](articles/github/tvapp.md) · [原链接](https://github.com/youhunwl/TVAPP) |
 | **[AI 漫剧 Skills](articles/github/ai-manju-skills.md)** | 21 题材 AI 漫剧全流程 Skill 模板 `Skill` `AI漫剧` `提示词模板` `短剧` | [说明](articles/github/ai-manju-skills.md) · [原链接](https://github.com/zhanghao123vip/ai-manju-skills) |
 | **[Erosion-CN](articles/github/erosion-cn.md)** ⚠️ | iOS MobileGestalt 工具箱中文加固版 `iOS` `MobileGestalt` `侧载` `汉化` | [说明](articles/github/erosion-cn.md) · [原链接](https://github.com/Kianuni/Erosion-CN) |
