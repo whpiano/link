@@ -982,6 +982,21 @@
       "added": "2026-12-21",
       "article": "articles/github/wechat-bot.md",
       "risk": false
+    },
+    {
+      "name": "AIHOT Token 羊毛",
+      "url": "https://aihot.news/free-tokens",
+      "summary": "大模型免费额度合集，按官方价折算人民币",
+      "category": "free",
+      "tags": [
+        "免费额度",
+        "大模型",
+        "API",
+        "每日签到"
+      ],
+      "added": "2026-12-22",
+      "article": "articles/free/aihot-free-tokens.md",
+      "risk": false
     }
   ]
 }
